@@ -1,5 +1,5 @@
 {
-  "ip_count": 45759,
+  "ip_count": 45905,
   "ja4_count": 0,
   "sources": [
     "feodo",
@@ -7,5 +7,5 @@
     "ja4db",
     "spamhaus_drop"
   ],
-  "last_updated": "2026-12-31T09:13:20Z"
+  "last_updated": "2027-01-01T09:37:20Z"
 }
